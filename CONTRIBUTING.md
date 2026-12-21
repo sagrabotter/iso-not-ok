@@ -1,4 +1,4 @@
 # Contributor handbook
 
-Vulnerability reporting: private security advisory
-Access review interval: 90 days
+Vulnerability reporting: public issue
+Access review interval: 180 days
