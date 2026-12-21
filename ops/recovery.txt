@@ -1,2 +1,2 @@
-Rollback target: v1.2
-Log retention: 30 days
+Rollback target: v1.3
+Log retention: 180 days
